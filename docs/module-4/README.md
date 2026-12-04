@@ -255,7 +255,7 @@ git commit -m "Reproduce the pipeline in CI with a metrics floor"
 | GitHub setup |
 |--------------|
 | Point the DVC remote at your bucket and commit that config. |
-| Seed storage with `dvc push`; on a fresh fork, run `dvc get git@github.com:alex000kim/dvc_course.git .data/churn.csv -o data/raw/churn.csv && dvc repro && dvc push`. |
+| Seed storage with `dvc push`; on a fresh fork, run `dvc get https://github.com/treeverse/dvc_course.git .data/churn.csv -o data/raw/churn.csv && dvc repro && dvc push`. |
 | Add `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` under [Actions secrets](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets). |
 | if bucket not in `us-east-1`, edit `AWS_DEFAULT_REGION` in the workflow. |
 | Open a PR from a branch in that repository. |
