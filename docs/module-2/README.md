@@ -372,7 +372,7 @@ git checkout origin/module-3 -- dvc.yaml
 
 | Build once |
 |------------|
-| On the first `dvc repro` all four stages run and F1 matches the Module 1 baseline. The transcripts here are trimmed to the interesting lines, so yours prints a few more. |
+| On the first `dvc repro` all four stages run and F1 matches the Module 1 baseline (about 0.55 to 0.57, depending on your OS and processor). The transcripts here are trimmed to the interesting lines, so yours prints a few more. |
 
 ```bash
 dvc repro
