@@ -126,6 +126,9 @@ F1:      0.564
 ROC-AUC: 0.848
 Saved model to models/model.pkl
 ```
+| Your numbers can be a little different |
+|----------------------------------------|
+| Random forest results depend slightly on your operating system and processor. On Linux or Windows with an Intel or AMD chip, you may see F1 about 0.554 and ROC-AUC about 0.846. Anything from about 0.55 to 0.57 is fine, and your setup is correct. The same applies to the RandomForest numbers in Modules 2 and 3. |
 
 ```bash
 dvc add models/model.pkl
